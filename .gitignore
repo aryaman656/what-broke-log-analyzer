@@ -1,0 +1,10 @@
+build/
+*.exe
+*.o
+*.a
+*.dll
+*.log
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
